@@ -253,6 +253,7 @@
 0 @I13@ INDI
 1 NAME Adélio Silvestre /Dias/
 1 SEX M
+1 SOUR 19510626 - Adelio Silvestre Dias - óbito.pdf
 1 BIRT
 2 DATE 21 JUN 1951
 2 PLAC Ribeirão do Pinhal, Paraná, Brazil
@@ -274,7 +275,8 @@
 0 @I15@ INDI
 1 NAME José Sebastião /Silvestre/
 1 SEX M
-1 BIRT
+1 SOUR 19560418 - José Sebastião Silvestre - nascimento.pdf
+1 BIRT Fazenda Santa Lina
 2 DATE 18 APR 1956
 2 PLAC Quatá, São Paulo, Brazil
 1 EVEN
@@ -514,7 +516,7 @@
 1 FAMC @F867@
 1 FAMS @F8@
 0 @I30@ INDI
-1 NAME Eugenia Emilia /Ribeiro/
+1 NAME Eugenia Emília /Ribeiro/
 1 SEX F
 1 SOUR 19530723 - Eugenia Emília Ribeiro - proclamas de casamento.pdf
 1 SOUR 19360607 - Emília filha de Hildebrando Alves Ribeiro e Zeferina Sergia de Jesus.pdf
@@ -1205,6 +1207,8 @@
 1 SEX M
 1 SOUR 18980312 - Sebastião Alves Ribeiro - batismo.pdf
 1 SOUR 19791124 - Sebastião Alves Ribeiro - certidão de óbito.pdf
+1 _MEM Sebastião Alves Ribeiro 1.jpg
+1 _MEM Sebastião Alves Ribeiro 2.jpg
 1 BIRT
 2 DATE 29 JAN 1898
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -1435,7 +1439,7 @@
 1 FAMC @F35@
 1 FAMS @F39@
 0 @I94@ INDI
-1 NAME Emilia /Nunes/
+1 NAME Emília /Nunes/
 1 SEX F
 1 SOUR 19390722 - José Lourenço da Silva - casamento.pdf
 1 SOUR 19390722 - José Lourenço da Silva - casamento - outro registro.pdf
@@ -22187,6 +22191,8 @@
 0 @I1870@ INDI
 1 NAME Floripa Silvestre /Dias/
 1 SEX F
+1 SOUR 19901210 - Clovis Silvestre Dias - óbito.pdf
+1 SOUR 19700710 - Claudemir Silvestre Dias - filho de Penido - óbito.pdf
 1 BIRT
 2 PLAC Salinas, Minas Gerais, Brasil
 1 FAMS @F780@
