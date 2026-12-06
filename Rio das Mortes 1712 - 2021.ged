@@ -113,7 +113,7 @@
 1 FAMC @F3@
 1 FAMS @F1@
 0 @I4@ INDI
-1 NAME Cicera Aparecida /Silvestre/
+1 NAME Cícera Aparecida /Silvestre/
 1 SEX F
 1 SOUR 19640802 - Cicera Aparecida Silvestre - nascimento.pdf
 1 BIRT
@@ -290,6 +290,8 @@
 1 SOUR 19230402 - Hildebrando Alves Ribeiro Casamento - Certidão.pdf
 1 SOUR 19730820 - Hildebrando Alves Ribeiro - Qualificação.pdf
 1 SOUR 19730920 - Hildebrando Alves Ribeiro - desapropriação.pdf
+1 SOUR 20031006 - DOESP.pdf
+1 SOUR Hildebrando Alves Ribeiro - manuscrito.pdf
 1 _MEM P9070116.JPG
 1 _MEM P9070161.JPG
 1 _MEM P9070148.JPG
@@ -318,6 +320,7 @@
 1 SOUR 19640318 - Zeferina Sergia de Jesus - Certidão de Óbito.pdf
 1 SOUR 19200704 - Maria - batismo.pdf
 1 SOUR 19201030 - batismo de José.pdf
+1 SOUR 20031006 - DOESP.pdf
 1 _MEM Zeferina Sergia de Jesus - Maria Salomé de Carvalho e José Eugênio Ribeiro.jpg
 1 _MEM P9070345.JPG
 1 _MEM P9070268.JPG
@@ -551,6 +554,7 @@
 1 NAME Isabel Eugenia /Ribeiro/
 1 SEX F
 1 SOUR 19561206 - Isabel Eugenia Ribeiro - proclamas de casamento.pdf
+1 SOUR 19651023 - Rafael - nascimento.pdf
 1 _MEM 1958 - batismo de Raquel Aparecida Lima.jpg
 1 _MEM P8310178.JPG
 1 BIRT
@@ -562,8 +566,10 @@
 1 FAMC @F3@
 1 FAMS @F11@
 0 @I33@ INDI
-1 NAME miguel arcanjo /lima/
+1 NAME Miguel Arcanjo /Lima/
 1 SEX M
+1 SOUR 19651023 - Rafael - nascimento.pdf
+1 SOUR 19561206 - Isabel Eugenia Ribeiro - proclamas de casamento.pdf
 1 _MEM P8290146.JPG
 1 _MEM P8310225.JPG
 1 _MEM P8310315.JPG
@@ -573,6 +579,7 @@
 1 DEAT
 2 DATE 16 FEB 2020
 2 PLAC São João del Rei, Minas Gerais, Brazil
+1 FAMC @F883@
 1 FAMS @F11@
 0 @I34@ INDI
 1 NAME José Alves /Ribeiro/
@@ -642,6 +649,12 @@
 1 BIRT
 2 DATE 16 MAR 1944
 2 PLAC Andrelândia, Minas Gerais, Brazil
+1 OCCU abastecedor de avião
+2 DATE 7 JUL 1966
+2 PLAC São Paulo, São Paulo, Brasil
+1 RESI Rua Continguíba, 48 - Indianópolis
+2 DATE 7 JUL 1966
+2 PLAC São Paulo, São Paulo, Brasil
 1 FAMC @F3@
 1 FAMS @F14@
 0 @I39@ INDI
@@ -701,7 +714,7 @@
 1 FAMC @F46@
 1 FAMS @F16@
 0 @I43@ INDI
-1 NAME Gabriela /Ferreira/
+1 NAME Gabriela Maria /Ferreira/
 1 SEX F
 1 SOUR 19160923 - Silvestre Antônio Dias - casamento.pdf
 1 SOUR 19190116 - Penido Antonio Dias - Batismo.pdf
@@ -1396,7 +1409,7 @@
 2 PLAC São Sebastião da Encruzilhada, Minas Gerais, Brasil
 1 FAMC @F35@
 0 @I91@ INDI
-1 NAME Joaquim Eugenio /Silva/
+1 NAME Joaquim Eugênio /Silva/
 1 SEX M
 1 SOUR 19110218 - joaquim - filho de José Eugenio Ribeiro e Maria Salomé.jpg
 1 _MEM Joaquim Eugenio Silva e Maria Joaquina da Silva.jpg
@@ -1425,6 +1438,7 @@
 1 SOUR 19390722 - José Lourenço da Silva - casamento.pdf
 1 SOUR 19390722 - José Lourenço da Silva - casamento - outro registro.pdf
 1 SOUR 19390000 - José Lourenço e Emília - habilitação ao casamento.pdf
+1 SOUR 20031006 - DOESP.pdf
 1 BIRT
 2 DATE 8 JAN 1912
 2 PLAC São Sebastião da Vitoria, São João del Rei, Minas Gerais, Brazil
@@ -1445,6 +1459,7 @@
 1 SOUR 19390722 - José Lourenço da Silva - casamento - outro registro.pdf
 1 SOUR 19390000 - José Lourenço e Emília - habilitação ao casamento.pdf
 1 SOUR 19390606 - Emília Nunes - batismo.jpg
+1 SOUR 20031006 - DOESP.pdf
 1 BIRT
 2 DATE 20 NOV 1920
 2 PLAC Encruzilhada, Minas Gerais, Brazil
@@ -1468,6 +1483,12 @@
 1 SOUR 20030710 - Jovem Eugênio Ribeiro - Óbito Certidão.pdf
 1 SOUR 19410917 - Jovem e Oranisia - casamento - outro registro.pdf
 1 SOUR 19410800 - Jovem Eugenio Ribeiro e Oranisia Candida de Jesus - habilitação ao casamento.pdf
+1 SOUR 20031006 - DOESP.pdf
+1 NOTE CAUSA DA MORTE
+2 CONT INSUFICIÊNCIA RENAL / INSUFICIÊNCIA CARDÍACA / HIPERTENSÃO ARTERIAL
+1 NOTE O FALECIDO ERA CASADO COM OROZINA CÂNDIDA DE JESUS. DEIXOU BENS A INVENTARIAR. DEIXOU 01 (UM) FILHO. LIVRO Nº C-13,
+2 CONT FL. 224 Vº, SOB O Nº 6.983.
+2 CONT Declarante: Jorge Alves Ribeiro
 1 BIRT Certidão transcrita em 1941
 2 DATE 6 DEC 1914
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -1506,6 +1527,13 @@
 0 @I97@ INDI
 1 NAME Jacob Eugenio /Ribeiro/
 1 SEX M
+1 SOUR 19201225 - Jacob - batismo.pdf
+1 SOUR 19541127 - Jacob Eugenio Ribeiro - Casamento - Certidão.pdf
+1 SOUR 20140224 - Jacob Eugênio Ribeiro.pdf
+1 SOUR 20150522 - Jacob Eugênio - Declaração Médica.pdf
+1 SOUR 19671024 - Escritura de Compra e Venda - Jacob Eugênio Ribeiro.pdf
+1 SOUR 20210616 - Jacob Eugenio Ribeiro - Interdição - 1011616-24.2015.8.26.0003.pdf
+1 SOUR 20070327 - Jacob Eugênio Ribeiro x INSS.pdf
 1 _MEM Jacob Eugenio Ribeiro.png
 1 BIRT
 2 DATE 26 NOV 1923
@@ -1514,11 +1542,17 @@
 2 DATE 8 SEP 2015
 2 PLAC São Paulo, São Paulo, Brazil
 1 OCCU comerciário
+1 BAPM
+1 EVEN UTI - Rede D'Or São Luiz - Jabaquara
+2 DATE 22 MAI 2015
+2 PLAC São Paulo, São Paulo, Brazil
 1 FAMC @F35@
 1 FAMS @F41@
 0 @I98@ INDI
 1 NAME Alzira Raphaela /Ferreira/
 1 SEX F
+1 SOUR 19541127 - Jacob Eugenio Ribeiro - Casamento - Certidão.pdf
+1 SOUR 20150707 - Alzira Raphaela Ferreira Ribeiro - Termo de Anuência.pdf
 1 BIRT
 2 DATE 26 SEP 1938
 2 PLAC Bias Fortes, Minas Gerais, Brazil
@@ -1584,6 +1618,8 @@
 0 @I105@ INDI
 1 NAME Maria Bárbara de /Araujo/
 1 SEX F
+1 SOUR 20031006 - DOESP.pdf
+1 _MEM P9070247.JPG
 1 DEAT
 2 PLAC São Paulo, São Paulo, Brazil
 1 FAMC @F35@
@@ -1598,7 +1634,13 @@
 1 NAME Pedro Carvalho /Ribeiro/
 1 SEX M
 1 SOUR 20130123 - Pedro Carvalho Ribeiro - óbito.pdf
+1 SOUR 20031006 - DOESP.pdf
+1 NOTE cpf: 521084228-20
+1 NOTE Causa da morte: AVC
 1 DEAT Hosp Municip A. Ribeiro de Saboya
+2 DATE 23 JAN 2013
+2 PLAC São Paulo, São Paulo, Brasil
+1 RESI Trav da Usina, 11 - Vila Santa Catarina
 2 DATE 23 JAN 2013
 2 PLAC São Paulo, São Paulo, Brasil
 1 FAMC @F35@
@@ -2574,7 +2616,7 @@
 0 @I177@ INDI
 1 NAME João Torquato de /Carvalho/
 1 SEX M
-1 _MEM 19090620 - Torquato filho de Jõao Torquato de Carvalho e Eulâmpia Liliosa de Carvalho.pdf
+1 SOUR 19090620 - Torquato filho de Jõao Torquato de Carvalho e Eulâmpia Liliosa de Carvalho.pdf
 1 BIRT
 2 DATE 28 JUL 1887
 2 PLAC Minas Gerais, Brazil
@@ -2587,7 +2629,6 @@
 0 @I178@ INDI
 1 NAME João Gonçalves de /Carvalho/
 1 SEX M
-1 SOUR João Gonçalves e Ana Candida.jpg
 1 _MEM Emília Augusta de Carvalho e o filho João Gonçalves.jpg
 1 _MEM João Gonçalves e Ana Candida.jpg
 1 _MEM João Gonçalves e Ana Candida foto2.jpg
@@ -24720,8 +24761,8 @@
 1 NAME Cleide Maria /Arruda/
 1 SEX F
 1 SOUR 19661215 - cleide maria arruda - nascimento.pdf
-1 SOUR P8290138.JPG
 1 _MEM cleide.jpg
+1 _MEM P8290138.JPG
 1 BIRT Saúde
 2 DATE 8 DEZ 1966
 2 PLAC São Paulo, São Paulo, Brasil
@@ -24934,9 +24975,10 @@
 1 FAMC @F881@
 1 FAMS @F878@
 0 @I2201@ INDI
-1 NAME natimorto
-1 SEX U
+1 NAME José Biagioni /Ribeiro/
+1 SEX M
 1 SOUR 19660705 - natimorto.pdf
+1 SOUR 19660707 - jose biagioni ribeiro - nascimento.jpg
 1 DEAT
 2 DATE 5 JUL 1966
 2 PLAC São Paulo, São Paulo, Brasil
@@ -25038,6 +25080,118 @@
 2 DATE 29 OUT 1965
 2 PLAC Ipuiúna, Minas Gerais, Brasil
 1 FAMC @F881@
+0 @I2215@ INDI
+1 NAME Maria da Glória Silva dos /Santos/
+1 SEX F
+1 SOUR 19731009 - Luiz Gonzaga dos Santos - óbito.pdf
+1 SOUR 20031006 - DOESP.pdf
+1 NOTE casamento: https://familysearch.org/ark:/61903/3:1:3Q9M-CSF8-891J-1
+1 _MEM Maria da Glória Silva Santos.jpg
+1 BIRT
+2 DATE 9 JUN 1941
+2 PLAC Andrelândia, Minas Gerais, Brasil
+1 DEAT
+2 DATE 15 MAR 2023
+2 PLAC São Paulo, São Paulo, Brasil
+1 FAMC @F38@
+0 @I2216@ INDI
+1 NAME Maria Aparecida De Jesus da /Silva/
+1 SEX F
+1 SOUR 20031006 - DOESP.pdf
+1 BIRT
+2 DATE 29 MAI 1938
+2 PLAC Andrelândia, Minas Gerais, Brasil
+1 FAMC @F38@
+0 @I2217@ INDI
+1 NAME Izaura Maria /Silva/
+1 SEX F
+1 NOTE casamento: https://familysearch.org/ark:/61903/3:1:3Q9M-CSNF-C9VK-F
+1 BIRT
+2 DATE 8 OUT 1941
+2 PLAC Andrelândia, Minas Gerais, Brasil
+1 FAMC @F38@
+0 @I2218@ INDI
+1 NAME Claudete Ferreira /Ribeiro/
+1 SEX F
+1 SOUR 20110113 - Claudete Ferreira Ribeiro.pdf
+1 NOTE CC:LV.B77 /FLS.150	/n. 012799
+2 CONT CPF 935794898-87
+2 CONT 
+2 CONT 
+2 CONT 
+1 _MEM Claudete Ferreira Ribeiro.png
+1 BIRT Jabaquara
+2 DATE 21 ABR 1957
+2 PLAC São Paulo, São Paulo, Brasil
+1 RESI Travessa Margacim, 55
+2 DATE MAR 2015
+2 PLAC São Paulo, São Paulo, Brasil
+1 FAMC @F41@
+0 @I2219@ INDI
+1 NAME Bernardete Ribeiro /Ramos/
+1 SEX F
+1 SOUR 19600916 - Bernardete Ribeiro Ramos - nascimento.pdf
+1 BIRT Reg Civil das Pessoas e de Notas 30o. Subdistrito
+2 DATE 16 SET 1960
+2 PLAC São Paulo, São Paulo, Brasil
+1 FAMC @F13@
+0 @I2220@ INDI
+1 NAME Manuel Alves /Lima/
+1 SEX M
+1 SOUR 19651023 - Rafael - nascimento.pdf
+1 FAMC @F884@
+1 FAMS @F883@
+0 @I2221@ INDI
+1 NAME Sebastiana Maria da /Conceição/
+1 SEX F
+1 SOUR 19651023 - Rafael - nascimento.pdf
+1 SOUR 19090118 - Sebastiana - batismo.pdf
+1 FAMC @F885@
+1 FAMS @F883@
+0 @I2222@ INDI
+1 NAME José Alves /Lima/
+1 SEX M
+1 FAMS @F884@
+0 @I2223@ INDI
+1 NAME Iria de Jesus /Lima/
+1 SEX F
+1 FAMS @F884@
+0 @I2224@ INDI
+1 NAME José Cesário /Ribeiro/
+1 SEX M
+1 SOUR 19090118 - Sebastiana - batismo.pdf
+1 SOUR 19071207 - casamento de José Cesário Ribeiro.pdf
+1 _MEM José Cesário Ribeiro.jpg
+1 FAMC @F886@
+1 FAMS @F885@
+0 @I2225@ INDI
+1 NAME Isaura Alves de /Moura/
+1 SEX F
+1 SOUR 19071207 - casamento de José Cesário Ribeiro.pdf
+1 SOUR 19090118 - Sebastiana - batismo.pdf
+1 _MEM Isaura Alves de Moura.jpg
+1 FAMS @F885@
+0 @I2226@ INDI
+1 NAME Antônio Belchior Da /Silva/
+1 SEX M
+1 SOUR 19071207 - casamento de José Cesário Ribeiro.pdf
+1 SOUR 18540220 - casamento de Antônio Belchior da Silva.pdf
+1 _MEM Antônio Belchior Da Silva.jpg
+1 FAMS @F886@
+0 @I2227@ INDI
+1 NAME Maria Basilia de /Faria/
+1 SEX F
+1 SOUR 18720210 - casamento de Antônio Belchior da Silva.pdf
+1 FAMC @F887@
+1 FAMS @F886@
+0 @I2228@ INDI
+1 NAME José Joaquim de /Faria/
+1 SEX M
+1 FAMS @F887@
+0 @I2229@ INDI
+1 NAME Ana Francisca /Moura/
+1 SEX F
+1 FAMS @F887@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -25128,6 +25282,7 @@
 0 @F13@ FAM
 1 HUSB @I37@
 1 WIFE @I36@
+1 CHIL @I2219@
 0 @F14@ FAM
 1 HUSB @I38@
 1 WIFE @I39@
@@ -25285,6 +25440,9 @@
 0 @F38@ FAM
 1 HUSB @I91@
 1 WIFE @I92@
+1 CHIL @I2216@
+1 CHIL @I2215@
+1 CHIL @I2217@
 0 @F39@ FAM
 1 HUSB @I93@
 1 WIFE @I94@
@@ -25299,6 +25457,7 @@
 0 @F41@ FAM
 1 HUSB @I97@
 1 WIFE @I98@
+1 CHIL @I2218@
 1 MARR
 2 DATE 27 de novembro de 1954
 2 PLAC São Paulo, São Paulo, Brasil
@@ -30649,5 +30808,32 @@
 1 HUSB @I2209@
 1 WIFE @I2210@
 1 CHIL @I84@
+1 MARR
+0 @F883@ FAM
+1 HUSB @I2220@
+1 WIFE @I2221@
+1 CHIL @I33@
+1 MARR
+0 @F884@ FAM
+1 HUSB @I2222@
+1 WIFE @I2223@
+1 CHIL @I2220@
+1 MARR
+0 @F885@ FAM
+1 HUSB @I2224@
+1 WIFE @I2225@
+1 CHIL @I2221@
+1 MARR
+2 DATE 7 DEZ 1907
+2 PLAC Madre de Deus, Minas Gerais, Brasil
+0 @F886@ FAM
+1 HUSB @I2226@
+1 WIFE @I2227@
+1 CHIL @I2224@
+1 MARR
+0 @F887@ FAM
+1 HUSB @I2228@
+1 WIFE @I2229@
+1 CHIL @I2227@
 1 MARR
 0 TRLR
