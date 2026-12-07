@@ -1543,6 +1543,8 @@
 2 PLAC São Paulo, São Paulo, Brazil
 1 OCCU comerciário
 1 BAPM
+2 DATE 25 DEC 1920
+2 PLAC São Vicente de Minas, São Vicente de Minas, Minas Gerais, Brazil
 1 EVEN UTI - Rede D'Or São Luiz - Jabaquara
 2 DATE 22 MAI 2015
 2 PLAC São Paulo, São Paulo, Brazil
@@ -2886,6 +2888,7 @@
 2 DATE 1 APR 1851
 1 FAMC @F750@
 1 FAMS @F87@
+1 FAMS @F888@
 0 @I197@ INDI
 1 NAME Justino
 1 SEX M
@@ -2922,10 +2925,14 @@
 1 SEX M
 1 SOUR 18350220 - Francisco Alves Lima - casamento.pdf
 1 SOUR 18360117 - Francisco filho de Francisco Alves Lima e Mariana Teresa de Jesus.pdf
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
 1 BIRT
 2 DATE ABT 1818
 1 DEAT
 2 DATE DECEASED
+1 RESI Termo de Jacuí
+2 DATE 3 FEB 1852
+2 PLAC São João del Rei, Minas Gerais, Brasil
 1 FAMC @F83@
 1 FAMS @F89@
 0 @I201@ INDI
@@ -2933,9 +2940,11 @@
 1 SEX F
 1 SOUR 18350220 - Francisco Alves Lima - casamento.pdf
 1 SOUR 18360117 - Francisco filho de Francisco Alves Lima e Mariana Teresa de Jesus.pdf
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
 1 NOTE filha de Joaquim Gomes Sandim e Maria Angélica de Jesus (primeira esposa, falecida por volta de 1823)
 1 DEAT
 2 DATE DECEASED
+1 FAMC @F888@
 1 FAMS @F89@
 0 @I202@ INDI
 1 NAME Antônio Alves /Lima/
@@ -3625,6 +3634,18 @@
 1 SOUR 17690615 - Alvará Régio - Cap. José Alves Lima.pdf
 1 SOUR 17690615 - José Alves Lima - pedido de confirmação.jpg
 1 SOUR 17850816 - Capitão José Alves Lima - requerimento engenho.jpg
+1 NOTE Principais Dados Históricos e Genealógicos
+2 CONT 
+2 CONT 
+2 CONT • Origem: Nasceu e foi batizado na freguesia de São Tiago de Castelo de Neiva, termo da vila de Barcelos, Arcebispado de Braga, em Portugal. Era filho de Manoel Gomes e Francisca Alves (ou Álvares).
+2 CONT 
+2 CONT • Chegada ao Brasil e Família: Emigrou para o Brasil por volta de 1750, fixando-se inicialmente na região de São João del-Rei e Tiradentes (antiga São José del-Rei), em Minas Gerais.
+2 CONT 
+2 CONT • Casamento: Casou-se em 14 de fevereiro de 1763, na Capela do Varador em Aiuruoca (MG), com Ana Maria da Conceição, filha de Manoel de Souza Vieira e Quitéria Maria da Conceição. Em 1763, também passou por diligência de habilitação para o cargo de Familiar do Santo Ofício.
+2 CONT 
+2 CONT • Patente e Propriedades: Alcançou a patente de Capitão das Ordenanças (tendo sido anteriormente Alferes). Residiu em seu sítio próximo à Barra do Rio Elvas, na região de São João del-Rei, e sua descendência expandiu-se pelo Sul de Minas.
+2 CONT 
+2 CONT • Falecimento e Descendência: Redigiu seu testamento em julho de 1791, vindo a falecer nesse mesmo ano. Deixou ampla descendência com Ana Maria da Conceição, incluindo os filhos Manoel, Joaquim, Francisco, Cristóvão, José, Carlos, Antônio, Inácio e Severino, entre outros.
 1 BIRT
 2 DATE 20 SEP 1721
 2 PLAC São Tiago, Castelo do Neiva, Viana do Castelo, Viana do Castelo, Portugal
@@ -7350,6 +7371,17 @@
 1 SOUR 17170514 - Amaro de Mendonça Coelho - provisão.jpg
 1 SOUR 17121012 - Casamento de Amaro de Mendonça Coelho e Maria da Assumção.pdf
 1 SOUR 16840119 - Capitão Amaro de Mendonça Coelho.pdf
+1 NOTE O Capitão da Companhia dos Auxiliares do Terço era o oficial responsável por comandar uma companhia dentro de um Terço Auxiliar, corpo militar de segunda linha no sistema de defesa do Império Português e do Brasil colonial (abaixo das tropas regulares/pagas de 1.ª linha e acima das Ordenanças de 3.ª linha)
+1 NOTE (1684–c. 1768) foi um colonizador açoriano que se estabeleceu na comarca do Rio das Mortes, em Minas Gerais. A nomeação passada na Vila do Carmo (atual Mariana) em 14 de maio de 1717 ocorreu durante o governo de D. Brás Baltasar da Silveira, então governador da Capitania de São Paulo e Minas do Ouro, em um momento de consolidação da administração militar e fiscal nas vilas mineradoras.
+1 NOTE • Autoridade e sede: A Vila do Carmo funcionava como a principal sede administrativa e residência dos governadores das Minas na década de 1710, de onde eram expedidas as cartas-patentes para os oficiais das tropas auxiliares e das ordenanças das comarcas vizinhas.
+2 CONT 
+2 CONT 
+2 CONT • Atuação local: Embora despachada na Vila do Carmo, a patente vinculava-se à sua atuação na região da Vila de São José (atual Tiradentes) e São João del-Rei, onde vivia, exercendo o comando militar de segunda linha na Comarca do Rio das Mortes.
+2 CONT 
+2 CONT 
+2 CONT • Importância social: Na sociedade mineira do século XVIII, o posto de capitão de uma companhia de auxiliares conferia prestígio político, isenções fiscais/jurídicas e autoridade para manter a ordem local e auxiliar na fiscalização dos caminhos do ouro.
+2 CONT 
+1 _MEM 17170514 - Amaro de Mendonça Coelho - índice.png
 1 BIRT
 2 DATE 1684
 2 PLAC Pedro Miguel, Horta, Faial, Azores, Portugal
@@ -7359,7 +7391,7 @@
 1 DEAT
 2 DATE BEF AUG 1768
 2 PLAC São João del Rei, Minas Gerais, Brazil
-1 OCCU Capitão
+1 OCCU Capitão da Companhia dos Auxiliares do Terço
 2 DATE 14 MAY 1717
 2 PLAC São João del Rei, Minas Gerais, Brazil
 1 FAMC @F340@
@@ -8759,6 +8791,9 @@
 0 @I660@ INDI
 1 NAME Manoel Munhoz /Paes/
 1 SEX M
+1 SOUR Lourenço de Brito Leme - Aportes à Genealogia Paulistana.pdf
+1 SOUR 17640423 - João Alves de Moraes e Ana Esmeria de Brito - casamento.pdf
+1 SOUR 17440925 - casamento de Manoel Munhoz Paes e Bernardina Soares.pdf
 1 BIRT
 2 DATE ABT 1723
 2 PLAC Taubaté, São Paulo, Brazil
@@ -8770,6 +8805,9 @@
 1 NAME Bernardina Soares de /Almeida/
 1 SEX F
 1 SOUR Manoel Francisco da Silva e os antigos troncos paulistas.pdf
+1 SOUR Lourenço de Brito Leme - Aportes à Genealogia Paulistana.pdf
+1 SOUR 17640423 - João Alves de Moraes e Ana Esmeria de Brito - casamento.pdf
+1 SOUR 17440925 - casamento de Manoel Munhoz Paes e Bernardina Soares.pdf
 1 BIRT
 2 DATE ABT 1728
 2 PLAC São João de Cananéia, São Paulo, Brazil
@@ -20695,13 +20733,9 @@
 1 NAME Joaquim Antônio Gomes /Sandim/
 1 SEX M
 1 SOUR 18541226 - Antônio - Filho de Joaquim Antônio Gomes Sandim e Carolina Leopoldina de Jesus.pdf
-1 SOUR 18690817 - óbito de Joaquim Gomes Sandim.pdf
 1 BIRT
 2 DATE 1812
 2 PLAC Minas Gerais, Brasil
-1 DEAT
-2 DATE 17 AUG 1869
-2 PLAC São João del Rei, Minas Gerais, Brasil
 1 FAMC @F751@
 1 FAMS @F781@
 0 @I1725@ INDI
@@ -21767,6 +21801,7 @@
 0 @I1824@ INDI
 1 NAME Bernardo Pacheco de /Carvalho/
 1 SEX M
+1 SOUR 18040912 - casamento de Bernardo Pacheco de Carvalho e Maria José de Jesus.pdf
 1 BIRT
 2 DATE 1778
 2 PLAC Prados, Minas Gerais, Brasil
@@ -21774,6 +21809,7 @@
 2 DATE 4 JUL 1828
 2 PLAC Santo Antônio do Amparo, Minas Gerais, Brasil
 1 FAMC @F761@
+1 FAMS @F894@
 0 @I1825@ INDI
 1 NAME Manoel Borges /Pacheco/
 1 SEX M
@@ -21817,6 +21853,10 @@
 1 SOUR 17490723 - João Lopes de Siqueira - confirmação da patente.pdf
 1 SOUR 17771006 - Ana Lopes de Siqueira-filha de João Lopes de Siqueira.pdf
 1 SOUR 18560000 - João Lopes de Siqueira - terras.pdf
+1 NOTE • Casamento e Descendência. Chegou ao Brasil nas primeiras décadas do século XVIII. Casou-se em 14 de junho de 1736, na Capela de Santo Antônio do Rio das Mortes (filial de São João del-Rei), com Ana da Fonseca Coutinho (filha de Feliciano da Silva Coutinho e Maria Portes d'El Rei). O casal teve 14 filhos documentados (além de uma filha natural anterior de João com Maria Preta, Angola, chamada Maria Lopes de Siqueira).
+2 CONT 
+2 CONT 
+2 CONT • Patrimônio e Testamento. Foram proprietários de terras e lavras minerais às margens do Rio Grande. Redigiram testamento conjunto em São João del-Rei em 11 de novembro de 1751. O documento foi aberto em 10 de abril de 1767, por ocasião do falecimento de João
 1 BIRT
 2 DATE 9 APR 1699
 2 PLAC Areia, Crestuma, Vila Nova de Gaia, Porto, Portugal
@@ -22092,6 +22132,22 @@
 1 SOUR 17171718 - Ignácio Franco Torres - capitão - indice.jpg
 1 SOUR 17171718 - Ignácio Franco Torres - escrivão - indice.jpg
 1 SOUR 17171718 - Ignácio Franco Torres - escrivao.jpg
+1 SOUR Revista-IHG-SJDR-Vol-XV.pdf
+1 NOTE Seu nome aparece assinando termos e traslados oficiais exatamente na época da criação e delimitação territorial da vizinha Vila de São José del-Rei (atual Tiradentes), em 1718, com a fórmula típica do cargo: "E eu Ignácio Franco Torres, escrivão da Câmara, aqui registei"
+2 CONT 
+2 CONT https://www.siaapm.cultura.mg.gov.br/acervo/rapm_pdf/1462.pdf
+1 NOTE Em setembro de 1719, ele também redigiu a resposta oficial do Senado da Câmara de São João del-Rei ao então governador da capitania, o Conde de Assumar (Dom Pedro de Almeida).
+2 CONT 
+2 CONT https://ihgsaojoaodelrei.org.br/wp-content/uploads/2021/12/Revista-IHG-SJDR-Vol-XV.pdf
+1 NOTE http://www.projetocompartilhar.org/DocsMgGL/inaciofrancotorres1737.htm
+1 NOTE Fiança de Manoel Gonçalves Todeia para o seu ofício de Alfaiate.
+2 CONT 
+2 CONT E logo no mesmo dia, mês e ano acima declarado, apareceu presente Manoel Gonçalves Todeia para efeito de tirar licença para poder usar do seu ofício de Alfaiate, e se obrigou por si e seus bens às posturas da Câmara, ficando sujeito a tudo o mais quanto de direito fosse, e deu por seu fiador a Francisco de Linhares que se obrigou na forma do estilo, de que fiz este termo que assinou com o dito seu fiador. E eu Ignácio Franco Torres, Escrivão da Câmara, o escrevi.
+2 CONT Assinaturas:
+2 CONT Francisco de Linhares (Fran.co de Linhares)
+2 CONT Manoel Gonçalves Todeia (M.el Glz toda)
+1 NOTE Controle de Ofícios Mecânicos: No Brasil Colônia, nenhum artesão (alfaiate, sapateiro, ferreiro, carpinteiro) podia abrir loja ou trabalhar livremente sem a licença da Câmara Municipal. Essa autorização exigia pagamento de taxas, exames de ofício (em vilas maiores) e a apresentação de um fiador.
+1 _MEM 17200727 - Ignácio Franco Torres - gegistro de licença para Manoel Gonçalves Todeya.png
 1 BIRT
 2 DATE ABT 1690
 2 PLAC Salvador, Bahia, Brasil
@@ -25192,6 +25248,155 @@
 1 NAME Ana Francisca /Moura/
 1 SEX F
 1 FAMS @F887@
+0 @I2230@ INDI
+1 NAME Joaquina Maria de /Jesus/
+1 SEX F
+1 SOUR 18360828 - Joaquina filha de Joaquim Gomes Sandim e Maria Ignácia.pdf
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 BAPM
+2 DATE 28 AUG 1836
+2 PLAC Silvianópolis, Minas Gerais, Brasil
+1 BIRT
+2 DATE 5 AUG 1936
+2 PLAC Silvianópolis, Minas Gerais, Brasil
+1 FAMC @F87@
+0 @I2231@ INDI
+1 NAME Joaquina
+1 SEX F
+1 SOUR 18330109 - óbito de Joaquina filha de Joaquim Gomes Sandim e Maria Ignácia.pdf
+1 BIRT
+2 DATE ABT 1819
+2 PLAC Pouso Alegre, Minas Gerais, Brasil
+1 DEAT
+2 DATE 9 JAN 1833
+2 PLAC Pouso Alegre, Minas Gerais, Brasil
+1 FAMC @F87@
+0 @I2232@ INDI
+1 NAME Joana
+1 SEX F
+1 SOUR 18381006 - óbito de Joana filha de Joaquim Gomes Sandim.pdf
+1 BIRT
+2 DATE ABT JUN 1838
+2 PLAC Pouso Alegre, Minas Gerais, Brasil
+1 DEAT
+2 DATE 6 OCT 1838
+2 PLAC Pouso Alegre, Minas Gerais, Brasil
+1 FAMC @F87@
+0 @I2233@ INDI
+1 NAME Maria /Eugênia/
+1 SEX F
+1 SOUR 18590825 - casamento de Maria Eugênia filha de Joaquim Gomes Sandim.pdf
+1 FAMC @F87@
+0 @I2234@ INDI
+1 NAME Maria Angélica de /Jesus/
+1 SEX F
+1 SOUR 18350220 - Francisco Alves Lima - casamento.pdf
+1 FAMS @F888@
+0 @I2235@ INDI
+1 NAME Francisca Maria /Bemardina/
+1 SEX F
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 FAMC @F888@
+1 FAMS @F889@
+0 @I2236@ INDI
+1 NAME Joao Alves /Fagundes/
+1 SEX M
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 NOTE Moradores em Campanha
+1 FAMS @F889@
+0 @I2237@ INDI
+1 NAME Maria Theresa de /Jesus/
+1 SEX F
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 FAMC @F888@
+1 FAMS @F890@
+0 @I2238@ INDI
+1 NAME José Antonio /Pinto/
+1 SEX M
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 NOTE Moradores em Campanha
+1 FAMS @F890@
+0 @I2239@ INDI
+1 NAME Justina Maria de /Jesus/
+1 SEX F
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 FAMS @F891@
+0 @I2240@ INDI
+1 NAME Sebastião Alves /Ribeiro/
+1 SEX M
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 NOTE Moradores em Jacuí
+1 FAMS @F891@
+0 @I2241@ INDI
+1 NAME Ana /Ignácia/
+1 SEX F
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 NOTE Moradora em Madre de Deus, Minas Gerais, em 1 APR 1851
+1 BIRT
+2 DATE ABT 1833
+1 FAMC @F87@
+0 @I2242@ INDI
+1 NAME José Gomes /Sandim/
+1 SEX M
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 SOUR 18570128 - Casamento de José Gomes Sandim filho de Joaquim Gomes Sandim.pdf
+1 SOUR 18300908 - José filho de Joaquim Gomes Sandim e Maria Ignácia.pdf
+1 NOTE Morador em Madre de Deus em 1 APR 1851
+1 BAPM
+2 DATE 8 SET 1830
+2 PLAC Silvianópolis, Minas Gerais, Brasil
+1 FAMC @F87@
+1 FAMS @F892@
+0 @I2243@ INDI
+1 NAME Maria /Theresa/
+1 SEX F
+1 SOUR 18510401 - Thereza Antonia de Souza - inventário.pdf
+1 NOTE Moradora em Madre de Deus em 1 APR 1851
+1 BIRT
+2 DATE ABT 1837
+1 FAMC @F87@
+0 @I2244@ INDI
+1 NAME Josefa
+1 SEX F
+1 SOUR 18300418 - óbito de Josefa - escrava de Joaquim Gomes Sandim.pdf
+1 DEAT
+2 DATE 18 APR 1830
+2 PLAC Pouso Alegre, Minas Gerais, Basil
+0 @I2245@ INDI
+1 NAME Alexandrina Escolástica de /Guimarães/
+1 SEX F
+1 SOUR 18570128 - Casamento de José Gomes Sandim filho de Joaquim Gomes Sandim.pdf
+1 FAMC @F893@
+1 FAMS @F892@
+0 @I2246@ INDI
+1 NAME Possidônio Gonçalves de /Carvaho/
+1 SEX M
+1 SOUR 18570128 - Casamento de José Gomes Sandim filho de Joaquim Gomes Sandim.pdf
+1 FAMS @F893@
+0 @I2247@ INDI
+1 NAME Maria Escolástica de /Guimarães/
+1 SEX F
+1 SOUR 18570128 - Casamento de José Gomes Sandim filho de Joaquim Gomes Sandim.pdf
+1 FAMS @F893@
+0 @I2248@ INDI
+1 NAME Maria José de /Jesus/
+1 SEX F
+1 SOUR 18040912 - casamento de Bernardo Pacheco de Carvalho e Maria José de Jesus.pdf
+1 FAMC @F895@
+1 FAMS @F894@
+0 @I2249@ INDI
+1 NAME Manoel Antônio de /Carvalho/
+1 SEX M
+1 SOUR 18040912 - casamento de Bernardo Pacheco de Carvalho e Maria José de Jesus.pdf
+1 OCCU Furriel
+2 DATE 12 SEP 1804
+2 PLAC Prados, Minas Gerais, Brasil
+1 FAMS @F895@
+0 @I2250@ INDI
+1 NAME Úrsula Branca de São /Joaquim/
+1 SEX F
+1 SOUR 18040912 - casamento de Bernardo Pacheco de Carvalho e Maria José de Jesus.pdf
+1 FAMS @F895@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -25771,6 +25976,13 @@
 1 WIFE @I195@
 1 CHIL @I147@
 1 CHIL @I199@
+1 CHIL @I2230@
+1 CHIL @I2231@
+1 CHIL @I2232@
+1 CHIL @I2233@
+1 CHIL @I2241@
+1 CHIL @I2242@
+1 CHIL @I2243@
 1 MARR
 2 DATE aproximadamente 1823
 2 PLAC Minas Gerais, Brasil
@@ -30835,5 +31047,44 @@
 1 HUSB @I2228@
 1 WIFE @I2229@
 1 CHIL @I2227@
+1 MARR
+0 @F888@ FAM
+1 HUSB @I196@
+1 WIFE @I2234@
+1 CHIL @I201@
+1 CHIL @I2235@
+1 CHIL @I2237@
+1 MARR
+0 @F889@ FAM
+1 HUSB @I2236@
+1 WIFE @I2235@
+1 MARR
+0 @F890@ FAM
+1 HUSB @I2238@
+1 WIFE @I2237@
+1 MARR
+0 @F891@ FAM
+1 HUSB @I2240@
+1 WIFE @I2239@
+1 MARR
+0 @F892@ FAM
+1 HUSB @I2242@
+1 WIFE @I2245@
+1 MARR
+0 @F893@ FAM
+1 HUSB @I2246@
+1 WIFE @I2247@
+1 CHIL @I2245@
+1 MARR
+0 @F894@ FAM
+1 HUSB @I1824@
+1 WIFE @I2248@
+1 MARR
+2 DATE 12 SEP 1804
+2 PLAC Prados, Minas Gerais, Brasil
+0 @F895@ FAM
+1 HUSB @I2249@
+1 WIFE @I2250@
+1 CHIL @I2248@
 1 MARR
 0 TRLR
