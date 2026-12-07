@@ -20495,7 +20495,7 @@
 2 DATE DECEASED
 1 FAMC @F749@
 0 @I1702@ INDI
-1 NAME Antonio Bernardino de /Araujo/
+1 NAME Antônio Bernardino de /Araujo/
 1 SEX M
 1 SOUR 19120113 - Antônio Bernardino de Araújo - segundo casamento.pdf
 1 SOUR 18880208 - casamento de Antônio Bernardino de Araújo e Josefina Bisantina Teixeira.pdf
@@ -24902,12 +24902,14 @@
 1 NAME Francisco Baldoino de /Carvalho/
 1 SEX M
 1 SOUR 19120113 - Antônio Bernardino de Araújo - segundo casamento.pdf
+1 SOUR 19101209 - Francisco Balduíno de Carvalho - inventário.pdf
 1 _MEM Francisco Balduíno de Carvalho Araújo.jpg
 1 FAMS @F873@
 0 @I2186@ INDI
 1 NAME Anna Mathildes de /Carvalho/
 1 SEX F
 1 SOUR 19120113 - Antônio Bernardino de Araújo - segundo casamento.pdf
+1 SOUR 19101209 - Francisco Balduíno de Carvalho - inventário.pdf
 1 _MEM Ana Matildes de Carvalho.jpg
 1 FAMS @F873@
 0 @I2187@ INDI
@@ -24964,6 +24966,7 @@
 1 SEX M
 1 SOUR 19110531 - Geraldo filho de Joaquim Batista de Carvalho Resende.pdf
 1 SOUR 19810721 - José Estevam de Carvalho - óbito.pdf
+1 SOUR 19101209 - Francisco Balduíno de Carvalho - inventário.pdf
 1 _MEM Joaquim Batista de Carvalho e Emídia.jpg
 1 BIRT Cajurú
 2 DATE 25 SET 1878
@@ -24975,6 +24978,7 @@
 1 SEX F
 1 SOUR 19110531 - Geraldo filho de Joaquim Batista de Carvalho Resende.pdf
 1 SOUR 19810721 - José Estevam de Carvalho - óbito.pdf
+1 SOUR 19101209 - Francisco Balduíno de Carvalho - inventário.pdf
 1 NOTE bisneta paterna de João Antônio de Araújo Cerqueira e Francisca Iria de Paula
 1 _MEM Joaquim Batista de Carvalho e Emídia.jpg
 1 BIRT São Miguel do Cajurú
@@ -25003,9 +25007,11 @@
 1 NAME Geraldo
 1 SEX M
 1 SOUR 19110531 - Geraldo filho de Joaquim Batista de Carvalho Resende.pdf
+1 NOTE padrinhos: Antônio Bernardino de Araújo, irmão de José Bernardino do Carmo Sandim, e Anna Ubaldina Resende.
 1 BAPM
 2 DATE 31 MAI 1911
 2 PLAC São Vicente Ferrer, Minas Gerais, Brasil
+1 FAMC @F876@
 0 @I2198@ INDI
 1 NAME Ana Cândida da /Silva/
 1 SEX F
@@ -31002,6 +31008,7 @@
 1 HUSB @I2193@
 1 WIFE @I2194@
 1 CHIL @I2196@
+1 CHIL @I2197@
 1 MARR
 0 @F877@ FAM
 1 HUSB @I1744@
