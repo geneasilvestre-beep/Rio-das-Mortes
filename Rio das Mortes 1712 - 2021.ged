@@ -4669,8 +4669,11 @@
 0 @I348@ INDI
 1 NAME Thereza Maria de /Jesus/
 1 SEX F
-1 BIRT
+1 SOUR 18250513 - casamento de Thereza Maria de Jesus filha de Domingos Marques Pereira.pdf
+1 SOUR 18050721 - Thereza filha de Domingos Marques Pereira.pdf
+1 BIRT Matriz de Nossa Senhora do Pilar
 2 DATE 21 JUL 1805
+2 PLAC São João del Rei, Minas Gerais, Brasil
 1 CHR
 2 DATE 21 JUL 1805
 2 PLAC Santana do Garambéu, Minas Gerais, Brazil
@@ -4694,12 +4697,14 @@
 1 BAPM
 2 DATE 15 NOV 1801
 2 PLAC Barbacena, Minas Gerais, Brazil
+1 FAMC @F896@
 1 FAMS @F153@
 0 @I350@ INDI
 1 NAME Ana Cândida de /Jesus/
 1 SEX F
+1 SOUR 17980526 - Ana filha de Domingos Marques Pereira.pdf
 1 BIRT
-2 DATE ABT 1810
+2 DATE 26 MAY 1798
 2 PLAC São João del Rei, Minas Gerais, Brazil
 1 DEAT
 2 DATE 22 JUL 1870
@@ -8616,6 +8621,8 @@
 1 NAME Manoel Alves /Valle/
 1 SEX M
 1 SOUR MANOEL ALVES VALLE.pdf
+1 SOUR Micaela Preta de Moraes e Manoel Alves Valle - trechos do inventário.pdf
+1 SOUR 17420700 - Joanna filha de Manoel Alves Vale e Micaela Preta de Moraes.pdf
 1 BIRT
 2 DATE ABT 1710
 2 PLAC Barcelos, Braga, Portugal
@@ -8630,6 +8637,8 @@
 1 SOUR MANOEL ALVES VALLE.pdf
 1 SOUR 18050000 - registros de casamento - Manoel Joaquim de Araújo e Maria Francisca.pdf
 1 SOUR 17800102 - Ana - afilhada de Antônio Tavares da Silva e Micaela Preta de Moraes.pdf
+1 SOUR Micaela Preta de Moraes e Manoel Alves Valle - trechos do inventário.pdf
+1 SOUR 17420700 - Joanna filha de Manoel Alves Vale e Micaela Preta de Moraes.pdf
 1 NOTE Antônio Tavares da Silva, filho de Ludovina e Domingos Tavares, é neto de Micaela Preta de Moraes
 1 BIRT
 2 DATE ABT 1712
@@ -25397,6 +25406,16 @@
 1 SEX F
 1 SOUR 18040912 - casamento de Bernardo Pacheco de Carvalho e Maria José de Jesus.pdf
 1 FAMS @F895@
+0 @I2251@ INDI
+1 NAME Vitor Antônio de /Oliveira/
+1 SEX M
+1 SOUR 18250513 - casamento de Thereza Maria de Jesus filha de Domingos Marques Pereira.pdf
+1 FAMS @F896@
+0 @I2252@ INDI
+1 NAME Maria Narciza de /Jesus/
+1 SEX F
+1 SOUR 18250513 - casamento de Thereza Maria de Jesus filha de Domingos Marques Pereira.pdf
+1 FAMS @F896@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -31086,5 +31105,10 @@
 1 HUSB @I2249@
 1 WIFE @I2250@
 1 CHIL @I2248@
+1 MARR
+0 @F896@ FAM
+1 HUSB @I2251@
+1 WIFE @I2252@
+1 CHIL @I349@
 1 MARR
 0 TRLR
