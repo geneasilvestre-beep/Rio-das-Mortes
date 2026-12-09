@@ -1085,6 +1085,7 @@
 0 @I70@ INDI
 1 NAME João /Meireles/
 1 SEX M
+1 SOUR 19621019 - João Meireles - óbito.pdf
 1 BIRT
 2 DATE 1907
 2 PLAC Carmo da Cachoeira, Minas Gerais, Brazil
@@ -4288,8 +4289,6 @@
 2 PLAC Ibituruna, Minas Gerais, Brazil
 1 RESI
 2 PLAC Piedade, São Paulo, Brazil
-1 RESI
-2 PLAC Nossa Senhora do Pilar, Ouro Preto, Minas Gerais, Brazil
 1 FAMC @F187@
 1 FAMS @F137@
 0 @I317@ INDI
