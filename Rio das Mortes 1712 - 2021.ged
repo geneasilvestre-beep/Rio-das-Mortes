@@ -1,5 +1,5 @@
 0 HEAD
-1 SOUR GEDCOM_EDITOR_VB
+1 SOUR GEDCOM_EDITOR_HTML
 1 GEDC
 2 VERS 5.5.1
 2 FORM LINEAGE-LINKED
@@ -276,12 +276,16 @@
 1 NAME José Sebastião /Silvestre/
 1 SEX M
 1 SOUR 19560418 - José Sebastião Silvestre - nascimento.pdf
+1 SOUR 19610222 - José SebastiãoSilvestre - óbito.pdf
 1 BIRT Fazenda Santa Lina
 2 DATE 18 APR 1956
 2 PLAC Quatá, São Paulo, Brazil
 1 EVEN
 2 DATE 18 APR 1956
 2 PLAC Quatá, Quatá, São Paulo, Brazil
+1 DEAT
+2 DATE 22 OCT 1961
+2 PLAC Ivaiporã, Paraná, Brasil
 1 FAMC @F2@
 0 @I16@ INDI
 1 NAME Hildebrando Alves /Ribeiro/
@@ -3481,6 +3485,19 @@
 1 NAME Rita de Cássia de /Resende/
 1 SEX F
 1 SOUR 18820000 - RITA DE CÁSSIA DE RESENDE - inventário.pdf
+1 SOUR 18551010 - João Inácio de Carvalho - inventário.pdf
+1 NOTE Inventário do pai
+2 CONT 
+2 CONT 10 de Outubro de 1855
+2 CONT 
+2 CONT 05- Dona Rita de Cássia Resende, de idade de dez anos.
+2 CONT 
+2 CONT 17 de Setembro de 1858
+2 CONT Local; São João del Rei
+2 CONT Tutor: Domingos da Silva Alves, procurador do Tutor João Cândido Carvalho de Araújo.
+2 CONT Dos órfãos:
+2 CONT (...) a herdeira Dona Delfina acha-se casada com Francisco Antonio de Carvalho.
+2 CONT (...) a órfã Dona Rita, tambem se acha casada com João Antonio de Carvalho
 1 BIRT
 2 DATE 1845
 2 PLAC São João del Rei, Minas Gerais, Brazil
@@ -9219,6 +9236,8 @@
 1 SEX M
 1 SOUR 17410312 - João José de Ávila - batismo.pdf
 1 SOUR 17730223 - João José de Ávila e Quitéria Maria do Nascimento - casamento.pdf
+1 SOUR Maria Inácia de Jesus - Gomes do Nascimento.pdf
+1 SOUR Guiomar de Alvarenga.pdf
 1 BIRT
 2 DATE 1741
 2 PLAC Barbacena, Minas Gerais, Brazil
@@ -9234,11 +9253,13 @@
 1 SEX F
 1 SOUR 17510400 - Quiteria Maria do Nascimento - batismo.pdf
 1 SOUR 17730223 - João José de Ávila e Quitéria Maria do Nascimento - casamento.pdf
+1 SOUR Maria Inácia de Jesus - Gomes do Nascimento.pdf
+1 SOUR Guiomar de Alvarenga.pdf
 1 BIRT
-2 DATE 1751
+2 DATE 2 SEP 1751
 2 PLAC Santo Antônio da Ibertioga, Barbacena, Minas Gerais, Brazil
 1 CHR
-2 DATE 3 DEC 1751
+2 DATE 2 SEP 1751
 2 PLAC Santo Antônio da Ibertioga, Barbacena, Minas Gerais, Brazil
 1 DEAT
 2 DATE AFT 30 MAR 1820
@@ -25421,6 +25442,40 @@
 1 SEX F
 1 SOUR 18250513 - casamento de Thereza Maria de Jesus filha de Domingos Marques Pereira.pdf
 1 FAMS @F896@
+0 @I2253@ INDI
+1 NAME Maria
+1 SEX F
+1 SOUR 18510414 - Maria filha de Franciso Braz de Carvalho.pdf
+1 BAPM
+2 DATE 14 APR 1851
+2 PLAC São João del Rei, Minas Gerais, Brasil
+1 BIRT
+2 DATE 15 MAR 1851
+2 PLAC São João del Rei, Minas Gerais, Brasil
+0 @I2254@ INDI
+1 NAME Manoel
+1 SEX M
+1 SOUR 18131120 - Manoel filho de José Alves Lima e Maria Ribeiro de Jesus.pdf
+1 BAPM
+2 DATE 20 NOV 1813
+2 PLAC São João del Rei, Minas Gerais, Brasil
+1 FAMC @F122@
+0 @I2255@ INDI
+1 NAME José
+1 SEX M
+1 SOUR 18521112 - José filho de Antônio Alves Lima e Anna Vieira.pdf
+1 NOTE Nota-se um erro sistemático nos registros deste livro no campo:
+2 CONT 
+2 CONT ... aos "... do dito mês ano"
+2 CONT 
+2 CONT o que tornou algumas datas de nascimento posteriores ao batismo
+1 BAPM
+2 DATE 12 NOV 1852
+2 PLAC Silvianópolis, Minas Gerais, Brasil
+1 BIRT
+2 DATE 20 OUT 1852
+2 PLAC Silvianópolis, Minas Gerais, Brasil
+1 FAMC @F90@
 0 @F1@ FAM
 1 HUSB @I2@
 1 WIFE @I3@
@@ -26026,6 +26081,7 @@
 0 @F90@ FAM
 1 HUSB @I202@
 1 WIFE @I203@
+1 CHIL @I2255@
 1 MARR
 2 DATE 1844
 2 PLAC Minas Gerais, Brasil
@@ -26229,6 +26285,7 @@
 1 WIFE @I284@
 1 CHIL @I229@
 1 CHIL @I1902@
+1 CHIL @I2254@
 1 MARR
 2 DATE 6 de maio de 1799
 2 PLAC São Miguel  do Cajuru, São João Del Rei, Minas Gerais, Brasil
